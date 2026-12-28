@@ -1,0 +1,81 @@
+# AppleFlow-QX Enhanced
+# Focused Quantumult X filter converted from relevant rules in mikudayop/siri-ai-rules
+# Not a full Shadowrocket configuration.
+# Siri base endpoints: DIRECT; Siri AI / Apple Intelligence and AI providers: PROXY.
+# Shadowrocket-only settings, unrelated site rules, global UDP/443 blocking,
+# and broad DOMAIN-KEYWORD,siri rules are intentionally excluded.
+
+# ===== Siri basic endpoints: DIRECT =====
+host-suffix, guzzoni.apple.com, direct
+host-suffix, siri.apple.com, direct
+host, dejavu.apple.com, direct
+host, sequoia.apple.com, direct
+host-suffix, smoot.apple.com, direct
+
+# ===== Siri AI / Apple Intelligence: PROXY =====
+host, seed.siri.apple.com, proxy
+host, api-siri-prod.apple.com, proxy
+host, gspe1-ssl.ls.apple.com, proxy
+host, gsp1-ssl.ls.apple.com, proxy
+host, ss-cleanup-proxy-prod.us-east-1m.app.apple.com, proxy
+host-suffix, smp-device-content.apple.com, proxy
+host-suffix, app.apple.com, proxy
+host-suffix, ropes.apple.com, proxy
+host-suffix, issuer.apple.com, proxy
+host-suffix, configuration.apple.com, proxy
+host-suffix, gdmf.apple.com, proxy
+host-suffix, mesu.apple.com, proxy
+host-suffix, setup.icloud.com, proxy
+host-suffix, apple-cloudkit.com, proxy
+host-suffix, apple-dns.net, proxy
+host-suffix, gs-loc.apple.com, proxy
+host-suffix, ls.apple.com, proxy
+host-suffix, gateway.icloud.com, proxy
+host, mask.icloud.com, proxy
+host, mask-h2.icloud.com, proxy
+host, mask-api.icloud.com, proxy
+host, mask-api.fe.apple-dns.net, proxy
+host, mask-api.fe2.apple-dns.net, proxy
+host, mask.apple-dns.net, proxy
+host, mask-t.apple-dns.net, proxy
+host-suffix, apple-relay.apple.com, proxy
+host-suffix, apple-relay.cloudflare.com, proxy
+host-suffix, apple-relay.fastly-edge.com, proxy
+host-suffix, apple-relay.akamaized.net, proxy
+host-suffix, cp4.cloudflare.com, proxy
+host-suffix, pximg.net, proxy
+
+# ===== OpenAI / ChatGPT / Sora: PROXY =====
+host-suffix, openai.com, proxy
+host-suffix, chatgpt.com, proxy
+host-suffix, chat.com, proxy
+host-suffix, sora.com, proxy
+host-suffix, oaistatic.com, proxy
+host-suffix, oaiusercontent.com, proxy
+host-suffix, oaistatsig.com, proxy
+host-suffix, openai.com.cdn.cloudflare.net, proxy
+host, openai-api.arkoselabs.com, proxy
+host-suffix, chatgpt.livekit.cloud, proxy
+host-suffix, host.livekit.cloud, proxy
+host-suffix, turn.livekit.cloud, proxy
+
+# ===== Google Gemini: PROXY =====
+host, alkalimakersuite-pa.clients6.google.com, proxy
+host, aistudio.google.com, proxy
+host, robinfrontend-pa.googleapis.com, proxy
+host, proactivebackend-pa.googleapis.com, proxy
+host, generativelanguage.googleapis.com, proxy
+host, gemini.gstatic.com, proxy
+host-suffix, gemini.google.com, proxy
+host, lens.google.com, proxy
+host-suffix, deepmind.google, proxy
+
+# ===== Claude: PROXY =====
+host-suffix, anthropic.com, proxy
+host-suffix, claude.ai, proxy
+host-suffix, claude.com, proxy
+host-suffix, claudeusercontent.com, proxy
+
+# ===== Grok: PROXY =====
+host-suffix, x.ai, proxy
+host-suffix, grok.com, proxy
